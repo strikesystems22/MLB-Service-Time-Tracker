@@ -66,9 +66,11 @@ export default function HomePage() {
   return (
     <>
       <Header tone="hero" />
-      <section className="relative isolate overflow-hidden bg-zinc-950 text-zinc-50">
-        <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_80%_60%_at_70%_20%,rgba(249,115,22,0.10),transparent_60%),linear-gradient(to_bottom,transparent,rgba(9,9,11,1))]" aria-hidden="true" />
-        <div className="pointer-events-none absolute inset-0 -z-10 opacity-[0.07] [background-image:linear-gradient(rgba(255,255,255,0.5)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.5)_1px,transparent_1px)] [background-size:56px_56px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" aria-hidden="true" />
+      <section className="relative isolate bg-zinc-950 text-zinc-50">
+        <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_70%_20%,rgba(249,115,22,0.10),transparent_60%),linear-gradient(to_bottom,transparent,rgba(9,9,11,1))]" aria-hidden="true" />
+        <div className="absolute inset-0 opacity-[0.07] [background-image:linear-gradient(rgba(255,255,255,0.5)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.5)_1px,transparent_1px)] [background-size:56px_56px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]" />
+        </div>
         <Hero
           picks={picks}
           tracked={stats.tracked}
