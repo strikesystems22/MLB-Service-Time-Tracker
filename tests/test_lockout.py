@@ -23,6 +23,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import build_lockout_page as blp  # noqa: E402
+import site_config  # noqa: E402
 
 PASS = 0
 FAIL = 0
@@ -535,16 +536,13 @@ def test_the_status_sentence_is_not_duplicated():
     )
 
 
-def test_the_page_carries_exactly_one_ga_tag_and_one_adsense_block():
+def test_the_page_carries_only_the_configured_tags():
     html_text = LOCKOUT_PAGE.read_text(encoding="utf-8")
-    ga_script = "googletagmanager.com/gtag/js?id=G-G04P969TLX"
-    ga_config = "gtag('config', 'G-G04P969TLX')"
-    adsense_script = "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8748967682918425"
-    adsense_meta = 'google-adsense-account" content="ca-pub-8748967682918425'
-    check("exactly one GA script tag", html_text.count(ga_script) == 1)
-    check("exactly one GA config call", html_text.count(ga_config) == 1)
-    check("exactly one AdSense script tag", html_text.count(adsense_script) == 1)
-    check("exactly one AdSense meta tag", html_text.count(adsense_meta) == 1)
+    ga, ads = site_config.GA_MEASUREMENT_ID, site_config.ADSENSE_CLIENT_ID
+    check("GA tag once if configured, else none", html_text.count("googletagmanager.com/gtag/js") == (1 if ga else 0))
+    check("GA config once if configured", html_text.count(f"gtag('config', '{ga}')") == (1 if ga else 0))
+    check("AdSense script once if configured", html_text.count("adsbygoogle.js?client=") == (1 if ads else 0))
+    check("AdSense meta once if configured", html_text.count("google-adsense-account") == (1 if ads else 0))
 
 
 def test_the_page_carries_the_footer_disclaimer_and_contact():
@@ -558,7 +556,8 @@ def test_the_page_carries_the_footer_disclaimer_and_contact():
     check("carries the required disclaimer sentence", required in normalized)
     check("links to About", "about.html" in html_text)
     check("links to Privacy", "privacy.html" in html_text)
-    check("shows the contact address", "contact@bigleagueservicetime.com" in html_text)
+    email = site_config.CONTACT_EMAIL
+    check("shows the contact address if one is set", (email in html_text) if email else "mailto:" not in html_text)
 
 
 def test_the_page_never_reveals_how_it_is_built():
@@ -905,16 +904,13 @@ def test_the_tab_strip_is_present_and_marks_the_right_tab_current():
         check("'Tracker' is NOT current on lockout-salary-cap.html", 'aria-current="page"' not in m4.group(1))
 
 
-def test_the_cap_page_carries_exactly_one_ga_tag_and_one_adsense_block():
+def test_the_cap_page_carries_only_the_configured_tags():
     html_text = CAP_PAGE.read_text(encoding="utf-8")
-    ga_script = "googletagmanager.com/gtag/js?id=G-G04P969TLX"
-    ga_config = "gtag('config', 'G-G04P969TLX')"
-    adsense_script = "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8748967682918425"
-    adsense_meta = 'google-adsense-account" content="ca-pub-8748967682918425'
-    check("exactly one GA script tag", html_text.count(ga_script) == 1)
-    check("exactly one GA config call", html_text.count(ga_config) == 1)
-    check("exactly one AdSense script tag", html_text.count(adsense_script) == 1)
-    check("exactly one AdSense meta tag", html_text.count(adsense_meta) == 1)
+    ga, ads = site_config.GA_MEASUREMENT_ID, site_config.ADSENSE_CLIENT_ID
+    check("GA tag once if configured, else none", html_text.count("googletagmanager.com/gtag/js") == (1 if ga else 0))
+    check("GA config once if configured", html_text.count(f"gtag('config', '{ga}')") == (1 if ga else 0))
+    check("AdSense script once if configured", html_text.count("adsbygoogle.js?client=") == (1 if ads else 0))
+    check("AdSense meta once if configured", html_text.count("google-adsense-account") == (1 if ads else 0))
 
 
 def test_the_cap_page_has_no_per_team_dollar_figures_or_method_leakage():
@@ -1015,7 +1011,7 @@ if __name__ == "__main__":
     test_the_page_has_been_built()
     test_the_page_links_the_site_stylesheets()
     test_the_status_sentence_is_not_duplicated()
-    test_the_page_carries_exactly_one_ga_tag_and_one_adsense_block()
+    test_the_page_carries_only_the_configured_tags()
     test_the_page_carries_the_footer_disclaimer_and_contact()
     test_the_page_never_reveals_how_it_is_built()
     test_the_page_says_public_data_not_public_mlb_data()
@@ -1042,7 +1038,7 @@ if __name__ == "__main__":
     test_the_cap_page_has_been_built()
     test_the_cap_page_shows_every_headline_figure_from_the_data_file()
     test_the_tab_strip_is_present_and_marks_the_right_tab_current()
-    test_the_cap_page_carries_exactly_one_ga_tag_and_one_adsense_block()
+    test_the_cap_page_carries_only_the_configured_tags()
     test_the_cap_page_has_no_per_team_dollar_figures_or_method_leakage()
     test_the_cap_page_json_ld_has_faqpage_article_and_breadcrumblist()
     test_the_cap_page_meta_description_fits_search_result_length()

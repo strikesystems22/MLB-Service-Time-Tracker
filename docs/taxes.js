@@ -524,7 +524,7 @@
 
     $("print-worksheet").innerHTML = `
       <h1>Duty day allocation worksheet — ${season.season}</h1>
-      <p class="ws-meta">Prepared ${generated} · bigleagueservicetime.com/taxes.html</p>
+      <p class="ws-meta">Prepared ${generated} · ${location.host}/taxes.html</p>
 
       <div class="ws-disclaimer">
         <b>This is an estimate and an organizational tool, not tax advice.</b>

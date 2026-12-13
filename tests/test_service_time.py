@@ -1685,14 +1685,14 @@ def test_a_player_page_is_only_published_for_a_rostered_player():
     check("a record with no flag at all is not", not _should_publish({}))
 
 
-def test_the_site_url_follows_docs_cname():
+def test_the_site_url_comes_from_site_config():
     """
-    Moving to a custom domain must not need a source edit. GitHub Pages reads
-    docs/CNAME to decide the domain, so the generator reads the same file --
-    the two cannot then disagree, and every canonical, og:url, sitemap entry
-    and JSON-LD url follows automatically.
+    The address is set once, in site_config.SITE_URL, and every canonical,
+    og:url, sitemap entry and JSON-LD url follows it.
     """
+    import site_config
     import write_player_pages as w
+    check("SITE_URL is site_config's", w.SITE_URL == site_config.SITE_URL)
     check("a custom domain is served from the root", w._base_path("https://example.com") == "/")
     check("a trailing slash does not double", w._base_path("https://example.com/") == "/")
     check(
@@ -3458,8 +3458,8 @@ def test_the_sheet_lists_every_required_row_and_never_the_shelved_tools():
         "What is service time?", "Can a team send a player down?", "About", "Neutrality", "Privacy",
     ):
         check(f"sheet lists {label!r}", label in sheet_text)
-    check("sheet lists the contact address",
-          "contact@bigleagueservicetime.com" in sheet_text)
+    check("sheet lists the contact address only if one is set",
+          (wpp.CONTACT_EMAIL in sheet_text) if wpp.CONTACT_EMAIL else "mailto:" not in sheet_text)
 
     check("header links the contract clock", "contract.html" in block)
     check("header does not link taxes.html anywhere", "taxes.html" not in block)
@@ -3603,7 +3603,7 @@ def test_the_footer_is_the_same_on_every_page():
     import write_player_pages as wpp
 
     ROOT = pathlib.Path(__file__).resolve().parents[1]
-    contact_link = "mailto:contact@bigleagueservicetime.com"
+    contact_link = f"mailto:{wpp.CONTACT_EMAIL}"
     required_hrefs = {
         "", "t/", "arbitration-eligible.html", "super-two.html", "options.html",
         "free-agents.html", "non-tender-watch.html", "contract.html",
@@ -3617,7 +3617,8 @@ def test_the_footer_is_the_same_on_every_page():
         block = _footer_block(html_text)
         check(f"{label}: footer reaches exactly the required destinations",
               _header_destinations(block) == required_hrefs)
-        check(f"{label}: footer shows the contact address", contact_link in block)
+        check(f"{label}: footer shows the contact address if set",
+              (contact_link in block) if wpp.CONTACT_EMAIL else "mailto:" not in block)
         check(f"{label}: footer links the contract clock",
               "contract.html" in block)
         check(f"{label}: footer does not link to duty days",
@@ -5400,7 +5401,7 @@ def _generated_sample_pages():
         "render_club": w.render_club("Atlanta Braves", [], "2026-01-01"),
         "render (player)": w.render(player, {}, "2026-01-01"),
         "_alumni_shell": w._alumni_shell(
-            "Title", "Desc", "https://bigleagueservicetime.com/alumni/",
+            "Title", "Desc", "https://example.com/alumni/",
             w._site_header(None), "", "Heading", "Sub", "Body", "2026-01-01", [],
         ),
         "render_explainer": w.render_explainer("2026-01-01"),
@@ -5411,31 +5412,25 @@ def _generated_sample_pages():
     return pages
 
 
-def test_every_page_carries_exactly_one_ga_tag_and_one_adsense_block():
+def test_every_page_carries_exactly_the_configured_tags():
     """
-    Measurement ID G-G04P969TLX and AdSense publisher ca-pub-8748967682918425
-    each have to land on every page once -- missing one makes a page's
-    traffic or ad delivery invisible, and a duplicate is a page that double-
-    fires analytics events. Generated pages share one constant
-    (write_player_pages.HEAD_TAGS); the six hand-written pages each carry
-    their own literal copy, which is exactly the shape that let the
-    Cloudflare token drift once before (see ANALYTICS's docstring) -- so
-    every hand-written copy is checked too, not just the generated ones.
+    Each id in site_config.py (GA, AdSense) lands on every page exactly once
+    when set, and on none when empty -- a duplicate double-fires analytics,
+    a miss hides a page's traffic. Generated pages share HEAD_TAGS; the
+    hand-written pages carry their own copy, so they are checked too.
     """
+    import site_config
     ROOT = pathlib.Path(__file__).resolve().parents[1]
     docs = ROOT / "docs"
-
-    ga_script = "googletagmanager.com/gtag/js?id=G-G04P969TLX"
-    ga_config = "gtag('config', 'G-G04P969TLX')"
-    adsense_script = "pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8748967682918425"
-    adsense_meta = 'google-adsense-account" content="ca-pub-8748967682918425'
-
+    ga, ads = site_config.GA_MEASUREMENT_ID, site_config.ADSENSE_CLIENT_ID
+    ga_script, ga_config = "googletagmanager.com/gtag/js?id=", f"gtag('config', '{ga}')"
+    adsense_script, adsense_meta = "adsbygoogle.js?client=", "google-adsense-account"
     for name in _HAND_WRITTEN_HTML_PAGES:
         html = (docs / name).read_text(encoding="utf-8")
-        check(f"{name}: exactly one GA script tag", html.count(ga_script) == 1)
-        check(f"{name}: exactly one GA config call", html.count(ga_config) == 1)
-        check(f"{name}: exactly one AdSense script tag", html.count(adsense_script) == 1)
-        check(f"{name}: exactly one AdSense meta tag", html.count(adsense_meta) == 1)
+        check(f"{name}: GA script count", html.count(ga_script) == (1 if ga else 0))
+        check(f"{name}: GA config count", html.count(ga_config) == (1 if ga else 0))
+        check(f"{name}: AdSense script count", html.count(adsense_script) == (1 if ads else 0))
+        check(f"{name}: AdSense meta count", html.count(adsense_meta) == (1 if ads else 0))
 
     import write_player_pages as w
     w._write_404()
@@ -5444,25 +5439,25 @@ def test_every_page_carries_exactly_one_ga_tag_and_one_adsense_block():
     generated["404"] = page404
 
     for name, html in generated.items():
-        ads_expected = 0 if name == "404" else 1
-        check(f"{name}: exactly one GA script tag", html.count(ga_script) == 1)
-        check(f"{name}: exactly one GA config call", html.count(ga_config) == 1)
+        ads_expected = 0 if name == "404" or not ads else 1
+        check(f"{name}: GA script count", html.count(ga_script) == (1 if ga else 0))
+        check(f"{name}: GA config count", html.count(ga_config) == (1 if ga else 0))
         check(f"{name}: AdSense script count", html.count(adsense_script) == ads_expected)
         check(f"{name}: AdSense meta count", html.count(adsense_meta) == ads_expected)
 
 
 def test_ads_txt_is_exact():
     """
-    ads.txt has one job: tell Google's crawler this site sells inventory
-    directly. A typo here silently breaks ad delivery with no error anyone
-    would see, so the content is pinned exactly rather than loosely matched.
+    ads.txt tells Google's crawler this site sells inventory directly. It
+    exists only while site_config.ADSENSE_CLIENT_ID is set, and then holds
+    exactly site_config.ads_txt() -- a typo silently breaks ad delivery.
     """
+    import site_config
     ROOT = pathlib.Path(__file__).resolve().parents[1]
-    text = (ROOT / "docs" / "ads.txt").read_text(encoding="utf-8")
-    check(
-        "ads.txt is exactly the one required line",
-        text.strip() == "google.com, pub-8748967682918425, DIRECT, f08c47fec0942fa0",
-    )
+    path = ROOT / "docs" / "ads.txt"
+    text = path.read_text(encoding="utf-8") if path.exists() else ""
+    check("ads.txt matches site_config (absent when ads are off)",
+          text == site_config.ads_txt())
     check("ads.txt is not swallowed by Jekyll", (ROOT / "docs" / ".nojekyll").exists())
 
 
@@ -5479,7 +5474,7 @@ def test_every_page_carries_the_required_footer_disclaimer_and_links():
         "team. Service time figures are our own calculations from public "
         "data."
     )
-    contact = "contact@bigleagueservicetime.com"
+    contact = __import__("site_config").CONTACT_EMAIL
 
     import write_player_pages as w
     w._write_404()
@@ -5493,7 +5488,8 @@ def test_every_page_carries_the_required_footer_disclaimer_and_links():
         check(f"{name}: carries the required disclaimer sentence", required in normalized)
         check(f"{name}: links to About", "about.html" in html)
         check(f"{name}: links to Privacy", "privacy.html" in html)
-        check(f"{name}: shows the contact address", contact in html)
+        check(f"{name}: shows the contact address if set",
+              (contact in html) if contact else "mailto:" not in html)
 
 
 def test_the_homepage_puts_numbers_before_the_long_explanation():
@@ -5611,8 +5607,8 @@ def test_about_page_stays_high_level():
           not re.search(r"\bAPI\b", about, re.IGNORECASE))
     check('about.html says "public data", never "public MLB data"',
           "public data" in about and "public mlb data" not in about.lower())
-    check("about.html carries the contact address",
-          "contact@bigleagueservicetime.com" in about)
+    email = __import__("site_config").CONTACT_EMAIL
+    check("about.html carries the contact address if set", (email in about) if email else "mailto:" not in about)
 
 
 def test_no_page_in_docs_links_or_names_the_raw_statsapi_endpoint():
@@ -5647,9 +5643,9 @@ def test_fetchers_send_an_honest_user_agent_and_use_the_shared_pause():
     import fetch_mlb_data as mlb
 
     check(
-        "the shared session sends the documented User-Agent",
+        "the shared session sends site_config's User-Agent",
         mlb._session.headers.get("User-Agent")
-        == "bigleagueservicetime.com (contact@bigleagueservicetime.com)",
+        == __import__("site_config").user_agent(),
     )
     check("USER_AGENT constant matches what the session actually sends",
           mlb.USER_AGENT == mlb._session.headers.get("User-Agent"))
@@ -6895,7 +6891,7 @@ if __name__ == "__main__":
     test_a_trade_out_of_an_option_does_not()
     test_a_slug_transliterates_an_accent_rather_than_dropping_it()
     test_a_player_page_is_only_published_for_a_rostered_player()
-    test_the_site_url_follows_docs_cname()
+    test_the_site_url_comes_from_site_config()
     test_a_club_page_path_is_derived_the_same_way_as_a_player_page()
     test_a_breadcrumb_marks_the_current_page_as_the_last_step()
     test_no_crumb_still_says_all_players()
@@ -6993,7 +6989,7 @@ if __name__ == "__main__":
     test_the_roy_loader_rejects_an_unsourced_or_malformed_entry()
     test_the_roy_list_is_not_treated_as_a_ruleset_version()
     test_a_traded_players_start_is_his_opening_day_club_not_the_latest_opener()
-    test_every_page_carries_exactly_one_ga_tag_and_one_adsense_block()
+    test_every_page_carries_exactly_the_configured_tags()
     test_ads_txt_is_exact()
     test_every_page_carries_the_required_footer_disclaimer_and_links()
     test_the_homepage_puts_numbers_before_the_long_explanation()

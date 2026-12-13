@@ -87,6 +87,9 @@ jobs:
       - name: Season calendar and service-time exceptions
         run: python tests/test_reference_data.py
 
+      - name: The previous owner's ids and domain stay out of this fork
+        run: python tests/test_site_identity.py
+
       - name: Outside-site names stay out of pages and data
         run: python tests/test_outside_site_names.py
 

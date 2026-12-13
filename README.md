@@ -4,7 +4,8 @@ Estimated major league service time for every player on a 40-man roster,
 plus a historical log of players who have since dropped off one. Rebuilt
 every morning at 8am US/Eastern by a GitHub Actions job.
 
-**Live site:** https://bigleagueservicetime.com
+**Live site:** https://service-time-tracker-fence-hq.vercel.app
+(set in `scripts/site_config.py`, with the contact email and any tag ids)
 
 Service time is what decides when a player reaches salary arbitration and
 free agency. 172 days credits a full year; 3.000 years reaches arbitration,
@@ -208,8 +209,8 @@ Eastern year-round with no manual upkeep.
 Unofficial and undocumented, no key required, and widely relied on by the
 baseball-analytics community.
 
-Every request identifies itself with an honest User-Agent
-(`bigleagueservicetime.com (contact@bigleagueservicetime.com)`) and waits
+Every request identifies itself with an honest User-Agent (the site's host,
+plus the contact email when one is set; see `site_config.user_agent()`) and waits
 about a second after each call (`MLB_FETCH_PAUSE_SECONDS`, default `1.0`) —
 one shared helper in `scripts/fetch_mlb_data.py` (`polite_pause()`), used by
 every fetcher. Transaction history is cached per player

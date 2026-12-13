@@ -53,7 +53,7 @@ import contracts  # noqa: E402
 import free_agent_winter  # noqa: E402
 import list_links  # noqa: E402
 import player_facts  # noqa: E402
-import site_tags  # noqa: E402
+import site_config, site_tags  # noqa: E402
 import table_html  # noqa: E402
 from mlb_clubs import CLUB_ABBR, CLUB_NAMES  # noqa: E402
 import options as option_years  # noqa: E402
@@ -69,28 +69,12 @@ DOCS = ROOT / "docs"
 PAGE_DIR = DOCS / "p"
 CLUB_DIR = DOCS / "t"
 
-DEFAULT_SITE_URL = "https://rainbowmang0.github.io/MLB-Service-Time-Tracker"
-
-
 def _site_url() -> str:
-    """Where this site is served from.
-
-    Read from docs/CNAME when it exists, because that is the file GitHub Pages
-    itself reads to decide the domain -- so the two can never disagree. Moving
-    to a custom domain is then exactly one action, `echo example.com >
-    docs/CNAME`, with no source edit to forget: every canonical URL, og:url,
-    sitemap entry and JSON-LD url below is derived from this.
-
-    A CNAME holds a bare hostname, never a scheme or a path. GitHub Pages
-    serves a custom domain from the root, which is why _base_path() collapses
-    to "/" for one and stays "/MLB-Service-Time-Tracker/" without.
-    """
-    cname = DOCS / "CNAME"
-    if cname.exists():
-        host = cname.read_text().strip().splitlines()[0].strip().rstrip("/")
-        if host:
-            return f"https://{host}"
-    return DEFAULT_SITE_URL
+    """Where this site is served from: site_config.SITE_URL, the one place
+    the address is set. Every canonical URL, og:url, sitemap entry and JSON-LD
+    url below is derived from this, so moving the site is a one-line edit
+    there plus a --recompute-derived rebuild."""
+    return site_config.SITE_URL
 
 
 def _base_path(site_url: str) -> str:
@@ -98,8 +82,7 @@ def _base_path(site_url: str) -> str:
 
     404.html needs this: GitHub Pages serves it for unknown paths anywhere on
     the site, including under /p/, so its links cannot be relative. A custom
-    domain is served from the root, so this collapses to "/" the moment
-    docs/CNAME appears.
+    domain is served from the root, so this collapses to "/" for one.
     """
     path = urllib.parse.urlsplit(site_url).path.rstrip("/")
     return f"{path}/" if path else "/"
@@ -188,7 +171,7 @@ def _site_header(current: str | None = None) -> str:
 
     Hrefs are BASE_PATH-absolute, not relative: this markup is emitted from
     /p/, /t/ and /alumni/ as well as the root, so a relative href would
-    resolve differently per directory. BASE_PATH is derived from docs/CNAME,
+    resolve differently per directory. BASE_PATH is derived from site_config.SITE_URL,
     so a domain move carries the header with it.
     """
     # Built piecewise rather than inline in the f-string: the CI runner is
@@ -243,9 +226,7 @@ def _site_header(current: str | None = None) -> str:
         f'<p class="sheet-h">Numbers</p><ul>{numbers}</ul>'
         f'<p class="sheet-h">Tools</p><ul>{tools}</ul>'
         f'<p class="sheet-h">Clubs</p><ul class="clubs">{clubs}</ul>'
-        f'<div class="site-links">{small_links}'
-        '<a href="mailto:contact@bigleagueservicetime.com">'
-        "contact@bigleagueservicetime.com</a></div>"
+        f'<div class="site-links">{small_links}{_contact_link(CONTACT_EMAIL)}</div>'
         "</div></details>"
         "</div>"
         f'<nav class="tabs" aria-label="Main">{tabs}</nav>'
@@ -2628,31 +2609,26 @@ def _write_urlset(name: str, urls: list[str]) -> None:
     )
 
 
-# Cloudflare Web Analytics. Cookieless, so no consent banner, and the token is
-# public by design -- it identifies the site to the beacon, it does not
-# authorise anything. Kept as one constant because it has to appear on every
-# generated page: miss one and that page's traffic is simply invisible.
-#
-# docs/index.html carries its own copy. It is hand-maintained and NOT generated
-# by this script, so it cannot read this constant -- if the token ever changes,
-# both places need it.
+# Cloudflare Web Analytics, Google Analytics, AdSense and the contact email
+# all come from site_config.py; an empty value there leaves its tag or link
+# out of every generated page. The hand-edited pages in docs/ cannot read
+# these, so tests/test_site_identity.py checks they agree.
+_CF_TOKEN = site_config.CLOUDFLARE_BEACON_TOKEN
 ANALYTICS = (
     "<!-- Cloudflare Web Analytics -->"
     "<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' "
-    "data-cf-beacon='{\"token\": \"b1a0b70a9b8944a9892a99bc56e22e15\"}'></script>"
+    f"data-cf-beacon='{{\"token\": \"{_CF_TOKEN}\"}}'></script>"
     "<!-- End Cloudflare Web Analytics -->"
-)
+) if _CF_TOKEN else ""
+GA_MEASUREMENT_ID = site_config.GA_MEASUREMENT_ID
+ADSENSE_CLIENT_ID = site_config.ADSENSE_CLIENT_ID
+CONTACT_EMAIL = site_config.CONTACT_EMAIL
 
-# Google Analytics 4 + AdSense. One constant pair for both, same reason
-# ANALYTICS above is one constant: they have to land on every generated page,
-# and a page that misses them is a page whose traffic and ad delivery are
-# simply invisible. docs/index.html, docs/taxes.html, docs/contract.html,
-# docs/neutrality.html, docs/about.html and docs/privacy.html are
-# hand-maintained and NOT generated by this script, so each carries its own
-# literal copy of the same two ids -- change the id here AND there.
-GA_MEASUREMENT_ID = "G-G04P969TLX"
-ADSENSE_CLIENT_ID = "ca-pub-8748967682918425"
-CONTACT_EMAIL = "contact@bigleagueservicetime.com"
+
+def _contact_link(email: str, label: str | None = None) -> str:
+    """A mailto link, or nothing when no contact email is configured."""
+    return f'<a href="mailto:{email}">{label or email}</a>' if email else ""
+
 
 HEAD_TAGS = site_tags.head_tags() + share_meta.tags(SITE_URL)
 HEAD_TAGS_NO_ADS = site_tags.head_tags(adsense=False) + share_meta.tags(SITE_URL)
@@ -2897,7 +2873,7 @@ def _site_footer() -> str:
             ("neutrality.html", "Neutrality"),
             ("privacy.html", "Privacy"),
         )
-    ) + f'<a href="mailto:{CONTACT_EMAIL}">Contact</a>'
+    ) + _contact_link(CONTACT_EMAIL, "Contact")
     return (
         '<footer class="site-foot">'
         '<h2 class="visually-hidden">Site map</h2>'
@@ -4050,6 +4026,11 @@ def _write_404() -> None:
 
 
 def _write_robots() -> None:
+    ads = DOCS / "ads.txt"  # AdSense's seller file; only while ads are on.
+    if site_config.ads_txt():
+        _write_if_changed(ads, site_config.ads_txt())
+    elif ads.exists():
+        ads.unlink()
     _write_if_changed(
         DOCS / "robots.txt",
         "User-agent: *\n"

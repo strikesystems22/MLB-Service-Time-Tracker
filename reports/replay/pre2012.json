@@ -116,11 +116,6 @@
   },
   {
     "name": "Alex Cintron",
-    "year": 2001,
-    "player_id": 400090
-  },
-  {
-    "name": "Alex Cintron",
     "year": 2002,
     "player_id": 400090
   },
@@ -177,11 +172,6 @@
   {
     "name": "Anderson Hernandez",
     "year": 2006,
-    "player_id": 435038
-  },
-  {
-    "name": "Anderson Hernandez",
-    "year": 2007,
     "player_id": 435038
   },
   {
@@ -681,11 +671,6 @@
   },
   {
     "name": "Brian Sweeney",
-    "year": 2004,
-    "player_id": 425789
-  },
-  {
-    "name": "Brian Sweeney",
     "year": 2006,
     "player_id": 425789
   },
@@ -792,11 +777,6 @@
   {
     "name": "Chad Paronto",
     "year": 2002,
-    "player_id": 406301
-  },
-  {
-    "name": "Chad Paronto",
-    "year": 2003,
     "player_id": 406301
   },
   {
@@ -982,11 +962,6 @@
   {
     "name": "Cody Ransom",
     "year": 2001,
-    "player_id": 285068
-  },
-  {
-    "name": "Cody Ransom",
-    "year": 2002,
     "player_id": 285068
   },
   {
@@ -1286,22 +1261,12 @@
   },
   {
     "name": "Denny Stark",
-    "year": 2001,
-    "player_id": 150128
-  },
-  {
-    "name": "Denny Stark",
     "year": 2002,
     "player_id": 150128
   },
   {
     "name": "Denny Stark",
     "year": 2003,
-    "player_id": 150128
-  },
-  {
-    "name": "Denny Stark",
-    "year": 2004,
     "player_id": 150128
   },
   {
@@ -1391,11 +1356,6 @@
   },
   {
     "name": "Elmer Dessens",
-    "year": 1997,
-    "player_id": 113296
-  },
-  {
-    "name": "Elmer Dessens",
     "year": 1998,
     "player_id": 113296
   },
@@ -1457,11 +1417,6 @@
   {
     "name": "Emil Brown",
     "year": 1998,
-    "player_id": 111548
-  },
-  {
-    "name": "Emil Brown",
-    "year": 1999,
     "player_id": 111548
   },
   {
@@ -1762,11 +1717,6 @@
   {
     "name": "Glendon Rusch",
     "year": 1998,
-    "player_id": 121556
-  },
-  {
-    "name": "Glendon Rusch",
-    "year": 1999,
     "player_id": 121556
   },
   {
@@ -2091,21 +2041,6 @@
   },
   {
     "name": "Jason Grilli",
-    "year": 2000,
-    "player_id": 276351
-  },
-  {
-    "name": "Jason Grilli",
-    "year": 2001,
-    "player_id": 276351
-  },
-  {
-    "name": "Jason Grilli",
-    "year": 2004,
-    "player_id": 276351
-  },
-  {
-    "name": "Jason Grilli",
     "year": 2005,
     "player_id": 276351
   },
@@ -2181,17 +2116,7 @@
   },
   {
     "name": "Jason Smith",
-    "year": 2001,
-    "player_id": 400136
-  },
-  {
-    "name": "Jason Smith",
     "year": 2002,
-    "player_id": 400136
-  },
-  {
-    "name": "Jason Smith",
-    "year": 2003,
     "player_id": 400136
   },
   {
@@ -2526,11 +2451,6 @@
   },
   {
     "name": "Jimmy Gobble",
-    "year": 2003,
-    "player_id": 425471
-  },
-  {
-    "name": "Jimmy Gobble",
     "year": 2004,
     "player_id": 425471
   },
@@ -2688,11 +2608,6 @@
     "name": "Jon Meloan",
     "year": 2009,
     "player_id": 459974
-  },
-  {
-    "name": "Jon Switzer",
-    "year": 2003,
-    "player_id": 408304
   },
   {
     "name": "Jon Switzer",
@@ -2956,11 +2871,6 @@
   },
   {
     "name": "Josh Towers",
-    "year": 2002,
-    "player_id": 346869
-  },
-  {
-    "name": "Josh Towers",
     "year": 2003,
     "player_id": 346869
   },
@@ -3026,16 +2936,6 @@
   },
   {
     "name": "Juan Rincon",
-    "year": 2001,
-    "player_id": 346799
-  },
-  {
-    "name": "Juan Rincon",
-    "year": 2002,
-    "player_id": 346799
-  },
-  {
-    "name": "Juan Rincon",
     "year": 2003,
     "player_id": 346799
   },
@@ -3128,16 +3028,6 @@
     "name": "Juan Rivera",
     "year": 2011,
     "player_id": 407487
-  },
-  {
-    "name": "Julian Tavarez",
-    "year": 1993,
-    "player_id": 123118
-  },
-  {
-    "name": "Julian Tavarez",
-    "year": 1994,
-    "player_id": 123118
   },
   {
     "name": "Julian Tavarez",
@@ -3313,11 +3203,6 @@
     "name": "Kevin Richardson",
     "year": 2009,
     "player_id": 459323
-  },
-  {
-    "name": "Kip Wells",
-    "year": 1999,
-    "player_id": 150337
   },
   {
     "name": "Kip Wells",
@@ -3518,11 +3403,6 @@
     "name": "Luis Valbuena",
     "year": 2012,
     "player_id": 472528
-  },
-  {
-    "name": "Luis Vizcaino",
-    "year": 1999,
-    "player_id": 150430
   },
   {
     "name": "Luis Vizcaino",
@@ -3846,11 +3726,6 @@
   },
   {
     "name": "Merkin Valdez",
-    "year": 2004,
-    "player_id": 429723
-  },
-  {
-    "name": "Merkin Valdez",
     "year": 2008,
     "player_id": 429723
   },
@@ -3883,11 +3758,6 @@
     "name": "Michel Hernandez",
     "year": 2009,
     "player_id": 150089
-  },
-  {
-    "name": "Miguel Cairo",
-    "year": 1996,
-    "player_id": 111867
   },
   {
     "name": "Miguel Cairo",
@@ -4016,11 +3886,6 @@
   },
   {
     "name": "Mike MacDougal",
-    "year": 2002,
-    "player_id": 213680
-  },
-  {
-    "name": "Mike MacDougal",
     "year": 2003,
     "player_id": 213680
   },
@@ -4091,11 +3956,6 @@
   },
   {
     "name": "Nate Robertson",
-    "year": 2003,
-    "player_id": 425146
-  },
-  {
-    "name": "Nate Robertson",
     "year": 2004,
     "player_id": 425146
   },
@@ -4136,11 +3996,6 @@
   },
   {
     "name": "Nelson Figueroa",
-    "year": 2000,
-    "player_id": 150153
-  },
-  {
-    "name": "Nelson Figueroa",
     "year": 2001,
     "player_id": 150153
   },
@@ -4152,11 +4007,6 @@
   {
     "name": "Nelson Figueroa",
     "year": 2003,
-    "player_id": 150153
-  },
-  {
-    "name": "Nelson Figueroa",
-    "year": 2004,
     "player_id": 150153
   },
   {
@@ -4193,11 +4043,6 @@
     "name": "Niuman Romero",
     "year": 2010,
     "player_id": 462962
-  },
-  {
-    "name": "Oscar Salazar",
-    "year": 2002,
-    "player_id": 400073
   },
   {
     "name": "Oscar Salazar",
@@ -4511,22 +4356,12 @@
   },
   {
     "name": "Ron Mahay",
-    "year": 1995,
-    "player_id": 118158
-  },
-  {
-    "name": "Ron Mahay",
     "year": 1997,
     "player_id": 118158
   },
   {
     "name": "Ron Mahay",
     "year": 1998,
-    "player_id": 118158
-  },
-  {
-    "name": "Ron Mahay",
-    "year": 1999,
     "player_id": 118158
   },
   {
@@ -4583,21 +4418,6 @@
     "name": "Ronnie Belliard",
     "year": 2010,
     "player_id": 150071
-  },
-  {
-    "name": "Roy Corcoran",
-    "year": 2003,
-    "player_id": 429981
-  },
-  {
-    "name": "Roy Corcoran",
-    "year": 2004,
-    "player_id": 429981
-  },
-  {
-    "name": "Roy Corcoran",
-    "year": 2005,
-    "player_id": 429981
   },
   {
     "name": "Roy Corcoran",
@@ -4678,11 +4498,6 @@
     "name": "Ryan Church",
     "year": 2010,
     "player_id": 425508
-  },
-  {
-    "name": "Ryan Freel",
-    "year": 2001,
-    "player_id": 150472
   },
   {
     "name": "Ryan Freel",
@@ -4806,11 +4621,6 @@
   },
   {
     "name": "Scott Moore",
-    "year": 2009,
-    "player_id": 445599
-  },
-  {
-    "name": "Scott Moore",
     "year": 2010,
     "player_id": 445599
   },
@@ -4827,16 +4637,6 @@
   {
     "name": "Sean Burnett",
     "year": 2005,
-    "player_id": 430634
-  },
-  {
-    "name": "Sean Burnett",
-    "year": 2006,
-    "player_id": 430634
-  },
-  {
-    "name": "Sean Burnett",
-    "year": 2007,
     "player_id": 430634
   },
   {
@@ -5161,11 +4961,6 @@
   },
   {
     "name": "Tyler Walker",
-    "year": 2002,
-    "player_id": 400104
-  },
-  {
-    "name": "Tyler Walker",
     "year": 2004,
     "player_id": 400104
   },
@@ -5193,11 +4988,6 @@
     "name": "Tyler Walker",
     "year": 2009,
     "player_id": 400104
-  },
-  {
-    "name": "Vicente Padilla",
-    "year": 1999,
-    "player_id": 218894
   },
   {
     "name": "Vicente Padilla",
