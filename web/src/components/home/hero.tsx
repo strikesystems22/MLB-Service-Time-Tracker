@@ -2,12 +2,11 @@
 
 import Link from "next/link";
 import * as React from "react";
-import { ArrowRight, Search } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 import { ServiceTimeCountUp } from "@/components/count-up";
+import { HeroSearch } from "@/components/home/hero-search";
 import { ServiceDial } from "@/components/home/service-dial";
-import { useSearch } from "@/components/search-provider";
-import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 export type HeroPick = {
@@ -35,8 +34,6 @@ export function Hero({
   dialLabels: { start: string; arbitration: string; freeAgency: string };
 }) {
   const [picked, setPicked] = React.useState(0);
-  const [q, setQ] = React.useState("");
-  const { open } = useSearch();
   const cur = picks[picked];
   const [mounted, setMounted] = React.useState(false);
   const [auto, setAuto] = React.useState(true);
@@ -60,7 +57,7 @@ export function Hero({
   };
 
   return (
-    <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 pt-10 pb-16 sm:px-6 md:pt-14 md:pb-20 lg:grid-cols-[1fr_420px] lg:px-8">
+    <div className="relative z-10 mx-auto grid max-w-6xl items-center gap-12 px-4 pt-10 pb-16 sm:px-6 md:pt-14 md:pb-20 lg:grid-cols-[1fr_420px] lg:px-8">
       <div className="page-in flex flex-col gap-6">
         <span className="inline-flex items-center gap-2 self-start rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-300">
           <span className="size-1.5 rounded-full bg-emerald-500" aria-hidden="true" />
@@ -72,33 +69,7 @@ export function Hero({
         <p className="max-w-[500px] text-lg leading-relaxed text-zinc-400 sm:text-[19px]">
           Arbitration, Super Two, free agency. See exactly where any big leaguer stands, down to the day.
         </p>
-        <form
-          role="search"
-          className="flex max-w-[520px] flex-col gap-2 sm:flex-row"
-          onSubmit={(e) => {
-            e.preventDefault();
-            open(q);
-          }}
-        >
-          <label htmlFor="hero-q" className="sr-only">
-            Search any player or club
-          </label>
-          <div className="relative flex-1">
-            <Search className="pointer-events-none absolute top-1/2 left-4 size-4 -translate-y-1/2 text-zinc-500" aria-hidden="true" />
-            <input
-              id="hero-q"
-              type="search"
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              placeholder="Search any player or club"
-              autoComplete="off"
-              className="h-13 w-full rounded-lg border border-zinc-700 bg-zinc-900 pr-4 pl-11 text-base text-zinc-50 outline-none placeholder:text-zinc-500 focus-visible:border-zinc-500 focus-visible:ring-[3px] focus-visible:ring-zinc-500/40"
-            />
-          </div>
-          <Button type="submit" variant="brand" size="xl" className="h-13">
-            Check the clock
-          </Button>
-        </form>
+        <HeroSearch />
         <div className="flex flex-wrap items-center gap-2">
           <span className="mr-1 text-[13px] text-zinc-500">Popular</span>
           {picks.map((p, i) => (
