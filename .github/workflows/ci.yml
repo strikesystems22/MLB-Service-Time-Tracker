@@ -237,3 +237,33 @@ jobs:
       # catches the two slug functions drifting apart.
       - name: Published files agree, and every link resolves
         run: python scripts/validate_published.py
+
+  # The Next.js site in web/. It is built from docs/data at build time, so a
+  # passing build also proves the generated JSON still has the shape the
+  # pages read. Lint first: it is cheaper than the build.
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Build every page
+        run: npm run build
+        env:
+          NEXT_TELEMETRY_DISABLED: "1"
