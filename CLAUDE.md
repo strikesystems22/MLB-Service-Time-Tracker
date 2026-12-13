@@ -8,10 +8,11 @@ service-time rules, Super Two, the duty-day tool, the contract clock, sitemaps/
 indexing, or when a code comment says *"see CLAUDE.md, '<section>'"* (those
 sections now live there). Don't read it end to end.
 
-- **Repo:** `RainbowMang0/MLB-Service-Time-Tracker`. **Live site:**
-  https://bigleagueservicetime.com — GitHub Pages, `main` branch, `/docs` folder
-  (`docs/` IS the public website; `.nojekyll`, so any file there is served).
-  `docs/CNAME` sets the domain and derives every published URL.
+- **Repo:** `strikesystems22/MLB-Service-Time-Tracker`, a fork of
+  `RainbowMang0/MLB-Service-Time-Tracker` (never write to the original).
+  `docs/` IS the public website (`main` branch). The site address, contact
+  email and any analytics/ad ids live in `scripts/site_config.py` only; an
+  empty value turns that feature off. Every published URL derives from it.
 - **Name:** "Big League Service Time Tracker", never "MLB Service Time Tracker"
   (MLB is a trademark). Descriptive "MLB Stats API", "not an official MLB/MLBPA
   figure" stays.

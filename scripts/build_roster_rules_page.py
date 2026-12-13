@@ -409,7 +409,7 @@ def problems(page: str) -> list[str]:
     need("draft date", RULE_5_DRAFT_DATE in page)
     need("three examples", page.count("<b>Example.</b>") == 3)
     need("FAQPage", '"@type": "FAQPage"' in page)
-    need("adsense", "ca-pub-8748967682918425" in page)
+    need("adsense", wpp.ADSENSE_CLIENT_ID in page)  # "" when ads are off
     for label, url in GLOSSARY:
         need(f"glossary {label}", url in page)
     for path in (

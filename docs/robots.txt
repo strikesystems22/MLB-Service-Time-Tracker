@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 # The data files are for the site's own use; there is nothing to index in them.
 Disallow: /data/
-Sitemap: https://bigleagueservicetime.com/sitemap.xml
+Sitemap: https://service-time-tracker-fence-hq.vercel.app/sitemap.xml

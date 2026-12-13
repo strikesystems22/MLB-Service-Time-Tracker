@@ -71,6 +71,16 @@
       "on_40_man": false
     },
     {
+      "player_id": 691730,
+      "name": "Alejandro Rosario",
+      "season": 2026,
+      "rulebook_days": 172,
+      "published_days": 0,
+      "reason": "2026 would add 172 days in a season of 0 games. The published days stay until that is reviewed.",
+      "cleared": false,
+      "on_40_man": true
+    },
+    {
       "player_id": 669743,
       "name": "Alex Call",
       "season": 2022,
@@ -1588,7 +1598,7 @@
       "published_days": 85,
       "reason": "2022 is 3 days below the published season (82 from the rulebook, 85 published).",
       "cleared": false,
-      "on_40_man": false
+      "on_40_man": true
     },
     {
       "player_id": 240694,
@@ -1809,6 +1819,16 @@
       "reason": "2010 is 7 days below the published season (16 from the rulebook, 23 published).",
       "cleared": false,
       "on_40_man": false
+    },
+    {
+      "player_id": 702518,
+      "name": "Jett Williams",
+      "season": 2026,
+      "rulebook_days": 172,
+      "published_days": 0,
+      "reason": "2026 would add 172 days in a season of 0 games. The published days stay until that is reviewed.",
+      "cleared": false,
+      "on_40_man": true
     },
     {
       "player_id": 596847,
@@ -2189,6 +2209,16 @@
       "reason": "2022 is 172 days below the published season (0 from the rulebook, 172 published).",
       "cleared": false,
       "on_40_man": false
+    },
+    {
+      "player_id": 595777,
+      "name": "Jurickson Profar",
+      "season": 2026,
+      "rulebook_days": 172,
+      "published_days": 0,
+      "reason": "2026 would add 172 days in a season of 0 games. The published days stay until that is reviewed.",
+      "cleared": false,
+      "on_40_man": true
     },
     {
       "player_id": 451629,
@@ -2629,6 +2659,16 @@
       "reason": "2018 is 39 days below the published season (100 from the rulebook, 139 published).",
       "cleared": false,
       "on_40_man": false
+    },
+    {
+      "player_id": 702650,
+      "name": "Michael Forret",
+      "season": 2026,
+      "rulebook_days": 78,
+      "published_days": 0,
+      "reason": "2026 would add 78 days in a season of 0 games. The published days stay until that is reviewed.",
+      "cleared": false,
+      "on_40_man": true
     },
     {
       "player_id": 283166,
@@ -3779,46 +3819,6 @@
       "reason": "2023 is 5 days below the published season (49 from the rulebook, 54 published).",
       "cleared": false,
       "on_40_man": false
-    },
-    {
-      "player_id": 691730,
-      "name": "Alejandro Rosario",
-      "season": 2026,
-      "rulebook_days": 172,
-      "published_days": 0,
-      "reason": "2026 would add 172 days in a season of 0 games. The published days stay until that is reviewed.",
-      "cleared": false,
-      "on_40_man": true
-    },
-    {
-      "player_id": 702518,
-      "name": "Jett Williams",
-      "season": 2026,
-      "rulebook_days": 172,
-      "published_days": 0,
-      "reason": "2026 would add 172 days in a season of 0 games. The published days stay until that is reviewed.",
-      "cleared": false,
-      "on_40_man": true
-    },
-    {
-      "player_id": 595777,
-      "name": "Jurickson Profar",
-      "season": 2026,
-      "rulebook_days": 172,
-      "published_days": 0,
-      "reason": "2026 would add 172 days in a season of 0 games. The published days stay until that is reviewed.",
-      "cleared": false,
-      "on_40_man": true
-    },
-    {
-      "player_id": 702650,
-      "name": "Michael Forret",
-      "season": 2026,
-      "rulebook_days": 78,
-      "published_days": 0,
-      "reason": "2026 would add 78 days in a season of 0 games. The published days stay until that is reviewed.",
-      "cleared": false,
-      "on_40_man": true
     }
   ]
 }

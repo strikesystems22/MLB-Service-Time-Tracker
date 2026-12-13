@@ -370,7 +370,7 @@ def problems(page: str, docs: Path | None = None) -> list[str]:
     lede = " ".join(re.search(r'<p class="lede">(.*?)</p>', page, re.S).group(1).split())
     need("lede is the one short sentence", lede == LEDE)
     need("lede is one sentence", lede.count(".") == 1 and lede.endswith("."))
-    need("adsense", "ca-pub-8748967682918425" in page)
+    need("adsense", wpp.ADSENSE_CLIENT_ID in page)  # "" when ads are off
     need("share image", 'property="og:image"' in page)
     calendar = page.split("<h2>Calendar</h2>", 1)[-1].split("<h2>By club</h2>", 1)[0]
     positions = [calendar.find(f'href="{wpp.BASE_PATH}{rel}"') for rel in _CALENDAR_ORDER]

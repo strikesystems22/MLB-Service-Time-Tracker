@@ -20,15 +20,15 @@ from dataclasses import dataclass
 from typing import Any
 
 import requests
+import site_config  # noqa: E402  (scripts/ is on sys.path for every caller)
 
 BASE_URL = "https://statsapi.mlb.com/api/v1"
 SPORT_ID_MLB = 1
 
 # An honest User-Agent naming the site and a way to reach whoever runs it --
-# statsapi.mlb.com is public and undocumented, and the polite thing an
-# unofficial client can do is make itself identifiable rather than blend in
-# with a browser's default string.
-USER_AGENT = "bigleagueservicetime.com (contact@bigleagueservicetime.com)"
+# statsapi.mlb.com is public and undocumented, so an unofficial client
+# should make itself identifiable rather than blend in with a browser.
+USER_AGENT = site_config.user_agent()  # site host, plus contact email if set
 
 _session = requests.Session()
 _session.headers.update(

@@ -388,7 +388,7 @@ def problems(page: str, docs: Path | None = None, payload: dict | None = None) -
     need("lede is one sentence", lede.count(".") == 1 and lede.endswith("."))
     need("pending section", 'id="pending"' in page)
     need("recent section", 'id="recent"' in page)
-    need("adsense", "ca-pub-8748967682918425" in page)
+    need("adsense", wpp.ADSENSE_CLIENT_ID in page)  # "" when ads are off
     need("share image", 'property="og:image"' in page)
     need("guide link", f'href="{wpp.BASE_PATH}{GUIDE}#dfa"' in page)
     if window:

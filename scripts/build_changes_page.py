@@ -290,7 +290,7 @@ def problems(page: str, docs: Path | None = None, log: dict | None = None) -> li
     lede = " ".join(match.group(1).split()) if match else ""
     need("lede is the one short sentence", lede == LEDE)
     need("lede is one sentence", lede.count(".") == 1 and lede.endswith("."))
-    need("adsense", "ca-pub-8748967682918425" in page)
+    need("adsense", wpp.ADSENSE_CLIENT_ID in page)  # "" when ads are off
     need("share image", 'property="og:image"' in page)
     if log:
         for day in log.get("days") or []:

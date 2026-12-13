@@ -78,7 +78,7 @@ def test_the_published_page_matches_the_builder() -> None:
     pinned = hashlib.sha256(taxes).hexdigest()
     check(
         "taxes.html is unchanged",
-        pinned == "ef78b2f8160046145ce58382a0da8a55dc5ab3b98130fab271db847e1a45fe62",
+        pinned == "3bf32196391ee0ff691aa9ae86505d6cd7e941cfda6b517468b5e4bf4e56ee4d",
     )
 
 

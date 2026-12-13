@@ -3,7 +3,8 @@
 The tags used to sit in ``<head>`` with ``async``, which still downloads and
 executes them while the page is loading. They now wait until the load event
 plus a few seconds, or until the first tap, key, or scroll, whichever comes
-first. The measurement id and the publisher id are unchanged.
+first. The ids come from site_config.py; an empty id leaves its tag out,
+and with both empty this emits nothing at all.
 
 Ad units use the auto format. Slot ids are blank until an ad unit exists;
 fill ``ADSENSE_SLOT_PLAYER`` and ``ADSENSE_SLOT_LIST`` and every page picks
@@ -13,8 +14,7 @@ account, not in the page.
 
 from __future__ import annotations
 
-GA_MEASUREMENT_ID = "G-G04P969TLX"
-ADSENSE_CLIENT_ID = "ca-pub-8748967682918425"
+import site_config
 
 # Owner to-do: create the units in AdSense and paste the slot ids here.
 ADSENSE_SLOT_PLAYER = ""
@@ -33,7 +33,11 @@ _LIST_RELS = frozenset({
 
 
 def head_tags(*, adsense: bool = True) -> str:
-    """Analytics, and ads unless this is the error page."""
+    """Analytics, and ads unless this is the error page. "" when both are off."""
+    ga_id = site_config.GA_MEASUREMENT_ID
+    ads_id = site_config.ADSENSE_CLIENT_ID if adsense else ""
+    if not ga_id and not ads_id:
+        return ""
     lines = [
         "<!-- Google Analytics -->",
         "<script>",
@@ -42,24 +46,27 @@ def head_tags(*, adsense: bool = True) -> str:
         "  function loadTags() {",
         "    if (started) return;",
         "    started = true;",
-        "    window.dataLayer = window.dataLayer || [];",
-        "    function gtag(){dataLayer.push(arguments);}",
-        "    window.gtag = gtag;",
-        "    gtag('js', new Date());",
-        f"    gtag('config', '{GA_MEASUREMENT_ID}');",
-        "    var ga = document.createElement('script');",
-        "    ga.async = true;",
-        f"    ga.src = 'https://www.googletagmanager.com/gtag/js?id={GA_MEASUREMENT_ID}';",
-        "    document.head.appendChild(ga);",
     ]
-    if adsense:
+    if ga_id:
+        lines += [
+            "    window.dataLayer = window.dataLayer || [];",
+            "    function gtag(){dataLayer.push(arguments);}",
+            "    window.gtag = gtag;",
+            "    gtag('js', new Date());",
+            f"    gtag('config', '{ga_id}');",
+            "    var ga = document.createElement('script');",
+            "    ga.async = true;",
+            f"    ga.src = 'https://www.googletagmanager.com/gtag/js?id={ga_id}';",
+            "    document.head.appendChild(ga);",
+        ]
+    if ads_id:
         lines += [
             "    var ads = document.createElement('script');",
             "    ads.async = true;",
             "    ads.crossOrigin = 'anonymous';",
             (
                 "    ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"
-                f"?client={ADSENSE_CLIENT_ID}';"
+                f"?client={ads_id}';"
             ),
             "    ads.onload = function () {",
             "      var slots = document.querySelectorAll('ins.adsbygoogle');",
@@ -84,10 +91,10 @@ def head_tags(*, adsense: bool = True) -> str:
         "</script>",
         "<!-- End Google Analytics -->",
     ]
-    if adsense:
+    if ads_id:
         lines += [
             "<!-- Google AdSense -->",
-            f'<meta name="google-adsense-account" content="{ADSENSE_CLIENT_ID}">',
+            f'<meta name="google-adsense-account" content="{ads_id}">',
             "<!-- End Google AdSense -->",
         ]
     return "\n".join(lines) + "\n"
@@ -101,13 +108,13 @@ def ad_slot(kind: str) -> str:
     move the page.
     """
     slot = ADSENSE_SLOT_PLAYER if kind == "player" else ADSENSE_SLOT_LIST
-    if not slot:
+    if not slot or not site_config.ADSENSE_CLIENT_ID:
         return ""
     slot_attr = f' data-ad-slot="{slot}"'
     return (
         '<aside class="ad-slot" aria-label="Advertisement">'
         '<ins class="adsbygoogle" style="display:block;min-height:280px" '
-        f'data-ad-client="{ADSENSE_CLIENT_ID}" data-ad-format="auto" '
+        f'data-ad-client="{site_config.ADSENSE_CLIENT_ID}" data-ad-format="auto" '
         f'data-full-width-responsive="true"{slot_attr}></ins>'
         "</aside>"
     )

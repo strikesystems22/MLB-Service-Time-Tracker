@@ -214,7 +214,7 @@ def test_share_image_and_parked_taxes_page():
     width = int.from_bytes(raw[16:20], "big")
     height = int.from_bytes(raw[20:24], "big")
     check(f"share image is 1200x630 ({width}x{height})", width == 1200 and height == 630)
-    tags = share_meta.tags("https://bigleagueservicetime.com")
+    tags = share_meta.tags("https://example.com")
     check("tags include og:image", 'property="og:image"' in tags)
     check("tags include twitter:card", 'name="twitter:card"' in tags)
     taxes = (ROOT / "docs" / "taxes.html").read_text(encoding="utf-8")
@@ -222,7 +222,7 @@ def test_share_image_and_parked_taxes_page():
     check(
         "taxes.html is the parked file",
         hashlib.sha256((ROOT / "docs" / "taxes.html").read_bytes()).hexdigest()
-        == "ef78b2f8160046145ce58382a0da8a55dc5ab3b98130fab271db847e1a45fe62",
+        == "3bf32196391ee0ff691aa9ae86505d6cd7e941cfda6b517468b5e4bf4e56ee4d",
     )
 
 
