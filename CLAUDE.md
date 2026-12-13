@@ -74,6 +74,8 @@ data/cache/transactions/       per-player transaction cache (rostered only); sti
 data/raw_transactions/         raw feed, one file per published player, not used by the math yet
 data/backfill_state.json       resumable backfill progress
 data/published_ids.json        ids ever given a page; only grows -- a page never comes down
+web/                           the Next.js + shadcn/ui site (reads docs/data at
+                               build time; see web/README.md)
 docs/index.html, app.js, styles.css      main table (hand-edited)
 docs/taxes.*, duty-days.js               duty-day tool (hand-edited; engine runs in node)
 docs/contract.html/.js, contract-page.js contract clock (engine / UI)
