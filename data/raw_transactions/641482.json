@@ -1,7 +1,7 @@
 {
   "player_id": 641482,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:fa497f1d2ea5876727b154d55d78a1ea96e2f876f5b532457487c8ef8674cc4d",
+  "fetched_at": "2026-12-14T08:18:28Z",
+  "checksum": "sha256:dadb5d6f4849ab909afed4040226f967e62a9c34642beba7eaa4113731e7cebb",
   "transactions": [
     {
       "id": 164904,
@@ -528,6 +528,26 @@
       "description": "LHP Nestor Cortes assigned to Trenton Thunder from Scranton/Wilkes-Barre RailRiders."
     },
     {
+      "id": 338728,
+      "person": {
+        "id": 641482,
+        "fullName": "Nestor Cortes",
+        "link": "/api/v1/people/641482",
+        "nameSlug": "nestor-cortes-641482"
+      },
+      "toTeam": {
+        "id": 531,
+        "name": "Scranton/Wilkes-Barre Highlanders",
+        "link": "/api/v1/teams/531"
+      },
+      "date": "2017-08-08",
+      "effectiveDate": "2017-08-08",
+      "resolutionDate": "2017-08-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Scranton/Wilkes-Barre RailRiders activated LHP Nestor Cortes."
+    },
+    {
       "id": 328286,
       "person": {
         "id": 641482,
@@ -550,26 +570,6 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "Nestor Cortes assigned to Scranton/Wilkes-Barre RailRiders from Trenton Thunder."
-    },
-    {
-      "id": 338728,
-      "person": {
-        "id": 641482,
-        "fullName": "Nestor Cortes",
-        "link": "/api/v1/people/641482",
-        "nameSlug": "nestor-cortes-641482"
-      },
-      "toTeam": {
-        "id": 531,
-        "name": "Scranton/Wilkes-Barre Highlanders",
-        "link": "/api/v1/teams/531"
-      },
-      "date": "2017-08-08",
-      "effectiveDate": "2017-08-08",
-      "resolutionDate": "2017-08-08",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Scranton/Wilkes-Barre RailRiders activated LHP Nestor Cortes."
     },
     {
       "id": 335327,
@@ -1248,7 +1248,7 @@
       "description": "New York Yankees traded LHP Nestor Cortes to Seattle Mariners for Future Considerations."
     },
     {
-      "id": 434657,
+      "id": 471338,
       "person": {
         "id": 641482,
         "fullName": "Nestor Cortes",
@@ -1268,7 +1268,7 @@
       "description": "LHP Nestor Cortes assigned to Estrellas Orientales."
     },
     {
-      "id": 471338,
+      "id": 434657,
       "person": {
         "id": 641482,
         "fullName": "Nestor Cortes",
@@ -1640,7 +1640,7 @@
       "description": "New York Yankees transferred LHP Nestor Cortes from the 15-day injured list to the 60-day injured list."
     },
     {
-      "id": 717813,
+      "id": 713782,
       "person": {
         "id": 641482,
         "fullName": "Nestor Cortes",
@@ -1665,7 +1665,7 @@
       "description": "New York Yankees sent LHP Nestor Cortes on a rehab assignment to Somerset Patriots."
     },
     {
-      "id": 713782,
+      "id": 717813,
       "person": {
         "id": 641482,
         "fullName": "Nestor Cortes",
@@ -2343,6 +2343,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "LHP Nestor Cortes elected free agency."
+    },
+    {
+      "id": 952456,
+      "person": {
+        "id": 641482,
+        "fullName": "Nestor Cortes",
+        "link": "/api/v1/people/641482",
+        "nameSlug": "nestor-cortes-641482"
+      },
+      "toTeam": {
+        "id": 669,
+        "name": "Estrellas Orientales",
+        "link": "/api/v1/teams/669"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "LHP Nestor Cortes assigned to Estrellas Orientales."
     }
   ]
 }

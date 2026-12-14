@@ -1,7 +1,7 @@
 {
   "player_id": 624415,
-  "fetched_at": "2026-11-09T23:12:59Z",
-  "checksum": "sha256:36a872d932b084d3b4635a387a3c894af716b8bb3157a9c33e70082f01215e91",
+  "fetched_at": "2026-12-14T08:18:28Z",
+  "checksum": "sha256:bc23f194d86c7251e7f585bf762e05947ae644529c63e7eac033bcc16da309a4",
   "transactions": [
     {
       "id": 127089,
@@ -308,7 +308,7 @@
       "description": "Toronto Blue Jays selected the contract of 2B Cavan Biggio from Buffalo Bisons."
     },
     {
-      "id": 477957,
+      "id": 477015,
       "person": {
         "id": 624415,
         "fullName": "Cavan Biggio",
@@ -328,7 +328,7 @@
       "description": "Toronto Blue Jays selected the contract of 2B Cavan Biggio."
     },
     {
-      "id": 477015,
+      "id": 477957,
       "person": {
         "id": 624415,
         "fullName": "Cavan Biggio",
@@ -393,7 +393,7 @@
       "description": "Toronto Blue Jays sent 2B Cavan Biggio on a rehab assignment to Buffalo Bisons."
     },
     {
-      "id": 494022,
+      "id": 494023,
       "person": {
         "id": 624415,
         "fullName": "Cavan Biggio",
@@ -413,7 +413,7 @@
       "description": "Toronto Blue Jays activated 2B Cavan Biggio."
     },
     {
-      "id": 494023,
+      "id": 494022,
       "person": {
         "id": 624415,
         "fullName": "Cavan Biggio",
@@ -955,26 +955,6 @@
       "description": "2B Cavan Biggio elected free agency."
     },
     {
-      "id": 809569,
-      "person": {
-        "id": 624415,
-        "fullName": "Cavan Biggio",
-        "link": "/api/v1/people/624415",
-        "nameSlug": "cavan-biggio-624415"
-      },
-      "toTeam": {
-        "id": 118,
-        "name": "Kansas City Royals",
-        "link": "/api/v1/teams/118"
-      },
-      "date": "2025-01-05",
-      "effectiveDate": "2025-01-05",
-      "resolutionDate": "2025-01-05",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Kansas City Royals signed free agent 2B Cavan Biggio to a minor league contract."
-    },
-    {
       "id": 809570,
       "person": {
         "id": 624415,
@@ -993,6 +973,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Cavan Biggio assigned to Omaha Storm Chasers."
+    },
+    {
+      "id": 809569,
+      "person": {
+        "id": 624415,
+        "fullName": "Cavan Biggio",
+        "link": "/api/v1/people/624415",
+        "nameSlug": "cavan-biggio-624415"
+      },
+      "toTeam": {
+        "id": 118,
+        "name": "Kansas City Royals",
+        "link": "/api/v1/teams/118"
+      },
+      "date": "2025-01-05",
+      "effectiveDate": "2025-01-05",
+      "resolutionDate": "2025-01-05",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Kansas City Royals signed free agent 2B Cavan Biggio to a minor league contract."
     },
     {
       "id": 822318,
@@ -1163,26 +1163,6 @@
       "description": "Kansas City Royals released 1B Cavan Biggio."
     },
     {
-      "id": 862917,
-      "person": {
-        "id": 624415,
-        "fullName": "Cavan Biggio",
-        "link": "/api/v1/people/624415",
-        "nameSlug": "cavan-biggio-624415"
-      },
-      "toTeam": {
-        "id": 108,
-        "name": "Los Angeles Angels",
-        "link": "/api/v1/teams/108"
-      },
-      "date": "2025-08-06",
-      "effectiveDate": "2025-08-06",
-      "resolutionDate": "2025-08-06",
-      "typeCode": "SFA",
-      "typeDesc": "Signed as Free Agent",
-      "description": "Los Angeles Angels signed free agent 1B Cavan Biggio to a minor league contract."
-    },
-    {
       "id": 862918,
       "person": {
         "id": 624415,
@@ -1201,6 +1181,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "1B Cavan Biggio assigned to Salt Lake Bees."
+    },
+    {
+      "id": 862917,
+      "person": {
+        "id": 624415,
+        "fullName": "Cavan Biggio",
+        "link": "/api/v1/people/624415",
+        "nameSlug": "cavan-biggio-624415"
+      },
+      "toTeam": {
+        "id": 108,
+        "name": "Los Angeles Angels",
+        "link": "/api/v1/teams/108"
+      },
+      "date": "2025-08-06",
+      "effectiveDate": "2025-08-06",
+      "resolutionDate": "2025-08-06",
+      "typeCode": "SFA",
+      "typeDesc": "Signed as Free Agent",
+      "description": "Los Angeles Angels signed free agent 1B Cavan Biggio to a minor league contract."
     },
     {
       "id": 875447,
@@ -1223,26 +1223,6 @@
       "description": "1B Cavan Biggio elected free agency."
     },
     {
-      "id": 886547,
-      "person": {
-        "id": 624415,
-        "fullName": "Cavan Biggio",
-        "link": "/api/v1/people/624415",
-        "nameSlug": "cavan-biggio-624415"
-      },
-      "toTeam": {
-        "id": 5434,
-        "name": "Sugar Land Space Cowboys",
-        "link": "/api/v1/teams/5434"
-      },
-      "date": "2026-02-15",
-      "effectiveDate": "2026-02-15",
-      "resolutionDate": "2026-02-15",
-      "typeCode": "ASG",
-      "typeDesc": "Assigned",
-      "description": "1B Cavan Biggio assigned to Sugar Land Space Cowboys."
-    },
-    {
       "id": 886599,
       "person": {
         "id": 624415,
@@ -1261,6 +1241,26 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "1B Cavan Biggio roster status changed by Houston Astros."
+    },
+    {
+      "id": 886547,
+      "person": {
+        "id": 624415,
+        "fullName": "Cavan Biggio",
+        "link": "/api/v1/people/624415",
+        "nameSlug": "cavan-biggio-624415"
+      },
+      "toTeam": {
+        "id": 5434,
+        "name": "Sugar Land Space Cowboys",
+        "link": "/api/v1/teams/5434"
+      },
+      "date": "2026-02-15",
+      "effectiveDate": "2026-02-15",
+      "resolutionDate": "2026-02-15",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Cavan Biggio assigned to Sugar Land Space Cowboys."
     },
     {
       "id": 886546,
@@ -1301,6 +1301,26 @@
       "typeCode": "DFA",
       "typeDesc": "Declared Free Agency",
       "description": "1B Cavan Biggio elected free agency."
+    },
+    {
+      "id": 952455,
+      "person": {
+        "id": 624415,
+        "fullName": "Cavan Biggio",
+        "link": "/api/v1/people/624415",
+        "nameSlug": "cavan-biggio-624415"
+      },
+      "toTeam": {
+        "id": 667,
+        "name": "Aguilas Cibaenas",
+        "link": "/api/v1/teams/667"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "ASG",
+      "typeDesc": "Assigned",
+      "description": "1B Cavan Biggio assigned to Aguilas Cibaenas."
     }
   ]
 }
