@@ -1,7 +1,7 @@
 {
   "player_id": 691858,
-  "fetched_at": "2026-12-10T02:32:30Z",
-  "checksum": "sha256:2211c2f6a9246d225a779d7ef97f72773bbe6d45bf62ca55270cafa8121b80bb",
+  "fetched_at": "2026-12-14T03:11:43Z",
+  "checksum": "sha256:1d58e46ed9aeda185b176b03a3fb8fb0b34ab39a899d778a84aa8302714ce897",
   "transactions": [
     {
       "id": 420840,
@@ -1027,6 +1027,46 @@
       "date": "2026-12-08",
       "effectiveDate": "2026-12-08",
       "resolutionDate": "2026-12-08",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Charros de Jalisco placed 2B Jared Serna on the reserve list."
+    },
+    {
+      "id": 952542,
+      "person": {
+        "id": 691858,
+        "fullName": "Jared Serna",
+        "link": "/api/v1/people/691858",
+        "nameSlug": "jared-serna-691858"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2026-12-12",
+      "effectiveDate": "2026-12-12",
+      "resolutionDate": "2026-12-12",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Charros de Jalisco activated 2B Jared Serna from the reserve list."
+    },
+    {
+      "id": 952556,
+      "person": {
+        "id": 691858,
+        "fullName": "Jared Serna",
+        "link": "/api/v1/people/691858",
+        "nameSlug": "jared-serna-691858"
+      },
+      "toTeam": {
+        "id": 674,
+        "name": "Charros de Jalisco",
+        "link": "/api/v1/teams/674"
+      },
+      "date": "2026-12-13",
+      "effectiveDate": "2026-12-13",
+      "resolutionDate": "2026-12-13",
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Charros de Jalisco placed 2B Jared Serna on the reserve list."
