@@ -1,7 +1,7 @@
 {
   "player_id": 649966,
-  "fetched_at": "2026-12-10T02:32:30Z",
-  "checksum": "sha256:475436176a659642bf39c61b2ed212a2450ae6a6cbef92afe420e348e7eab595",
+  "fetched_at": "2026-12-14T08:26:13Z",
+  "checksum": "sha256:7004b9779feaa9e1e27d9319550100eafa364ecac51a962d032b899f85d1d081",
   "transactions": [
     {
       "id": 177726,
@@ -68,6 +68,26 @@
       "description": "2B Luis Urias assigned to AZL Padres from DSL Padres."
     },
     {
+      "id": 211211,
+      "person": {
+        "id": 649966,
+        "fullName": "Luis Urías",
+        "link": "/api/v1/people/649966",
+        "nameSlug": "luis-urias-649966"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2014-11-06",
+      "effectiveDate": "2014-11-06",
+      "resolutionDate": "2014-11-06",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Yaquis de Obregon placed 2B Luis Urias on the reserve list."
+    },
+    {
       "id": 211152,
       "person": {
         "id": 649966,
@@ -108,26 +128,6 @@
       "description": "2B Luis Urias assigned to Yaquis de Obregon."
     },
     {
-      "id": 211211,
-      "person": {
-        "id": 649966,
-        "fullName": "Luis Urías",
-        "link": "/api/v1/people/649966",
-        "nameSlug": "luis-urias-649966"
-      },
-      "toTeam": {
-        "id": 680,
-        "name": "Yaquis de Obregon",
-        "link": "/api/v1/teams/680"
-      },
-      "date": "2014-11-06",
-      "effectiveDate": "2014-11-06",
-      "resolutionDate": "2014-11-06",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Yaquis de Obregon placed 2B Luis Urias on the reserve list."
-    },
-    {
       "id": 211495,
       "person": {
         "id": 649966,
@@ -143,6 +143,26 @@
       "date": "2014-11-14",
       "effectiveDate": "2014-11-14",
       "resolutionDate": "2014-11-14",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Yaquis de Obregon activated 2B Luis Urias."
+    },
+    {
+      "id": 213480,
+      "person": {
+        "id": 649966,
+        "fullName": "Luis Urías",
+        "link": "/api/v1/people/649966",
+        "nameSlug": "luis-urias-649966"
+      },
+      "toTeam": {
+        "id": 680,
+        "name": "Yaquis de Obregon",
+        "link": "/api/v1/teams/680"
+      },
+      "date": "2014-12-10",
+      "effectiveDate": "2014-12-10",
+      "resolutionDate": "2014-12-10",
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Yaquis de Obregon activated 2B Luis Urias."
@@ -166,26 +186,6 @@
       "typeCode": "SC",
       "typeDesc": "Status Change",
       "description": "Yaquis de Obregon placed 2B Luis Urias on the reserve list."
-    },
-    {
-      "id": 213480,
-      "person": {
-        "id": 649966,
-        "fullName": "Luis Urías",
-        "link": "/api/v1/people/649966",
-        "nameSlug": "luis-urias-649966"
-      },
-      "toTeam": {
-        "id": 680,
-        "name": "Yaquis de Obregon",
-        "link": "/api/v1/teams/680"
-      },
-      "date": "2014-12-10",
-      "effectiveDate": "2014-12-10",
-      "resolutionDate": "2014-12-10",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Yaquis de Obregon activated 2B Luis Urias."
     },
     {
       "id": 231254,
@@ -536,26 +536,6 @@
       "description": "2B Luis Urias assigned to El Paso Chihuahuas from San Antonio Missions."
     },
     {
-      "id": 368746,
-      "person": {
-        "id": 649966,
-        "fullName": "Luis Urías",
-        "link": "/api/v1/people/649966",
-        "nameSlug": "luis-urias-649966"
-      },
-      "toTeam": {
-        "id": 4904,
-        "name": "El Paso Chihuahuas",
-        "link": "/api/v1/teams/4904"
-      },
-      "date": "2018-07-14",
-      "effectiveDate": "2018-07-14",
-      "resolutionDate": "2018-07-14",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "El Paso Chihuahuas placed 2B Luis Urias on the temporarily inactive list."
-    },
-    {
       "id": 366736,
       "person": {
         "id": 649966,
@@ -574,6 +554,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "2B Luis Urias assigned to World Futures."
+    },
+    {
+      "id": 368746,
+      "person": {
+        "id": 649966,
+        "fullName": "Luis Urías",
+        "link": "/api/v1/people/649966",
+        "nameSlug": "luis-urias-649966"
+      },
+      "toTeam": {
+        "id": 4904,
+        "name": "El Paso Chihuahuas",
+        "link": "/api/v1/teams/4904"
+      },
+      "date": "2018-07-14",
+      "effectiveDate": "2018-07-14",
+      "resolutionDate": "2018-07-14",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "El Paso Chihuahuas placed 2B Luis Urias on the temporarily inactive list."
     },
     {
       "id": 369445,
@@ -804,7 +804,7 @@
       "description": "Milwaukee Brewers placed 2B Luis Urias on the 10-day injured list."
     },
     {
-      "id": 449170,
+      "id": 480612,
       "person": {
         "id": 649966,
         "fullName": "Luis Urías",
@@ -844,7 +844,7 @@
       "description": "Milwaukee Brewers activated 2B Luis Urias from the 10-day injured list."
     },
     {
-      "id": 480612,
+      "id": 449170,
       "person": {
         "id": 649966,
         "fullName": "Luis Urías",
@@ -1587,26 +1587,6 @@
       "description": "Mexico activated 2B Luis Urías."
     },
     {
-      "id": 895684,
-      "person": {
-        "id": 649966,
-        "fullName": "Luis Urías",
-        "link": "/api/v1/people/649966",
-        "nameSlug": "luis-urias-649966"
-      },
-      "toTeam": {
-        "id": 2310,
-        "name": "Reno Aces",
-        "link": "/api/v1/teams/2310"
-      },
-      "date": "2026-03-13",
-      "effectiveDate": "2026-03-13",
-      "resolutionDate": "2026-03-13",
-      "typeCode": "SC",
-      "typeDesc": "Status Change",
-      "description": "Reno Aces activated SS Luis Urías."
-    },
-    {
       "id": 891931,
       "person": {
         "id": 649966,
@@ -1645,6 +1625,26 @@
       "typeCode": "ASG",
       "typeDesc": "Assigned",
       "description": "SS Luis Urías assigned to Reno Aces."
+    },
+    {
+      "id": 895684,
+      "person": {
+        "id": 649966,
+        "fullName": "Luis Urías",
+        "link": "/api/v1/people/649966",
+        "nameSlug": "luis-urias-649966"
+      },
+      "toTeam": {
+        "id": 2310,
+        "name": "Reno Aces",
+        "link": "/api/v1/teams/2310"
+      },
+      "date": "2026-03-13",
+      "effectiveDate": "2026-03-13",
+      "resolutionDate": "2026-03-13",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Reno Aces activated SS Luis Urías."
     },
     {
       "id": 895685,
@@ -1840,7 +1840,7 @@
       "description": "Toronto Blue Jays placed 2B Luis Urías on the 10-day injured list. Right quad strain."
     },
     {
-      "id": 943617,
+      "id": 941062,
       "person": {
         "id": 649966,
         "fullName": "Luis Urías",
@@ -1865,7 +1865,7 @@
       "description": "Toronto Blue Jays sent 2B Luis Urías on a rehab assignment to Dunedin Blue Jays."
     },
     {
-      "id": 941062,
+      "id": 943617,
       "person": {
         "id": 649966,
         "fullName": "Luis Urías",
@@ -2012,6 +2012,46 @@
       "typeCode": "TR",
       "typeDesc": "Trade",
       "description": "Yaquis de Obregon traded 2B Luis Urías to Naranjeros de Hermosillo for RHP Angel Hernandez and SS Reivaj Garcia."
+    },
+    {
+      "id": 952482,
+      "person": {
+        "id": 649966,
+        "fullName": "Luis Urías",
+        "link": "/api/v1/people/649966",
+        "nameSlug": "luis-urias-649966"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo activated 2B Luis Urías from the reserve list."
+    },
+    {
+      "id": 952483,
+      "person": {
+        "id": 649966,
+        "fullName": "Luis Urías",
+        "link": "/api/v1/people/649966",
+        "nameSlug": "luis-urias-649966"
+      },
+      "toTeam": {
+        "id": 677,
+        "name": "Naranjeros de Hermosillo",
+        "link": "/api/v1/teams/677"
+      },
+      "date": "2026-12-11",
+      "effectiveDate": "2026-12-11",
+      "resolutionDate": "2026-12-11",
+      "typeCode": "SC",
+      "typeDesc": "Status Change",
+      "description": "Naranjeros de Hermosillo activated 2B Luis Urías from the reserve list."
     }
   ]
 }
