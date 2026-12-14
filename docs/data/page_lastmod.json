@@ -112,8 +112,8 @@
 "lastmod": "2026-12-13"
 },
 "changes.html": {
-"hash": "b183b1c1467fcbbe",
-"lastmod": "2026-12-13"
+"hash": "688d5af7d429b505",
+"lastmod": "2026-12-14"
 },
 "contract.html": {
 "hash": "dc249c0d2a937513",
@@ -124,8 +124,8 @@
 "lastmod": "2026-12-13"
 },
 "dfa-outcomes.html": {
-"hash": "60ed5d008242d8ae",
-"lastmod": "2026-12-13"
+"hash": "06201bd2ecebfe41",
+"lastmod": "2026-12-14"
 },
 "free-agents.html": {
 "hash": "a9dac5e6a82299cb",
@@ -136,12 +136,12 @@
 "lastmod": "2026-12-13"
 },
 "lockout-salary-cap.html": {
-"hash": "4b6ce18110f1be54",
-"lastmod": "2026-12-03"
+"hash": "8ae0e822a2f452cd",
+"lastmod": "2026-12-14"
 },
 "lockout.html": {
-"hash": "bb50d5d586df8301",
-"lastmod": "2026-12-13"
+"hash": "3bdc782020a44666",
+"lastmod": "2026-12-14"
 },
 "neutrality.html": {
 "hash": "ac4baefe9cfaad8e",
@@ -152,8 +152,8 @@
 "lastmod": "2026-12-13"
 },
 "offseason.html": {
-"hash": "f4542d1f2aa2dadf",
-"lastmod": "2026-11-24"
+"hash": "cee54a7fddc5f8f1",
+"lastmod": "2026-12-14"
 },
 "options.html": {
 "hash": "5f2ab88deaa35381",
@@ -16072,12 +16072,12 @@
 "lastmod": "2026-12-13"
 },
 "rule-5.html": {
-"hash": "d746c273690c6736",
-"lastmod": "2026-11-29"
+"hash": "2b8005c628945473",
+"lastmod": "2026-12-14"
 },
 "send-a-player-down.html": {
-"hash": "ebe5c68b3831e0a1",
-"lastmod": "2026-11-22"
+"hash": "8decf209ee139f7c",
+"lastmod": "2026-12-14"
 },
 "service-time.html": {
 "hash": "c52b7d32d7988144",
@@ -16104,8 +16104,8 @@
 "lastmod": "2026-12-13"
 },
 "t/arizona-diamondbacks-rule-5.html": {
-"hash": "bed577507517315a",
-"lastmod": "2026-11-29"
+"hash": "4cc8f2b5cdc1f2ee",
+"lastmod": "2026-12-14"
 },
 "t/arizona-diamondbacks.html": {
 "hash": "28abac11f33acb67",
@@ -16128,8 +16128,8 @@
 "lastmod": "2026-12-13"
 },
 "t/athletics-rule-5.html": {
-"hash": "0ed134baac6e6839",
-"lastmod": "2026-11-29"
+"hash": "81d40b6d0ce4f287",
+"lastmod": "2026-12-14"
 },
 "t/athletics.html": {
 "hash": "8961914dc7a2475d",
@@ -16152,8 +16152,8 @@
 "lastmod": "2026-12-13"
 },
 "t/atlanta-braves-rule-5.html": {
-"hash": "14c90c3dba96801b",
-"lastmod": "2026-11-29"
+"hash": "0ec61d0b3590a64a",
+"lastmod": "2026-12-14"
 },
 "t/atlanta-braves.html": {
 "hash": "b398609243853f60",
@@ -16176,8 +16176,8 @@
 "lastmod": "2026-12-13"
 },
 "t/baltimore-orioles-rule-5.html": {
-"hash": "72391d09e40497df",
-"lastmod": "2026-11-29"
+"hash": "d1affab9b549b6ea",
+"lastmod": "2026-12-14"
 },
 "t/baltimore-orioles.html": {
 "hash": "93ab556e50057d61",
@@ -16200,8 +16200,8 @@
 "lastmod": "2026-12-13"
 },
 "t/boston-red-sox-rule-5.html": {
-"hash": "c950866ac24cc0ad",
-"lastmod": "2026-11-29"
+"hash": "2fa8ecc532b956f6",
+"lastmod": "2026-12-14"
 },
 "t/boston-red-sox.html": {
 "hash": "583489fc149667a4",
@@ -16224,8 +16224,8 @@
 "lastmod": "2026-12-13"
 },
 "t/chicago-cubs-rule-5.html": {
-"hash": "82e141c46bbbe2df",
-"lastmod": "2026-11-29"
+"hash": "e07ea29191d950d0",
+"lastmod": "2026-12-14"
 },
 "t/chicago-cubs.html": {
 "hash": "1c3379d76bc9d0ae",
@@ -16248,8 +16248,8 @@
 "lastmod": "2026-12-13"
 },
 "t/chicago-white-sox-rule-5.html": {
-"hash": "af66ec6b9f5c9e9f",
-"lastmod": "2026-11-29"
+"hash": "9500ab26e9fa00ff",
+"lastmod": "2026-12-14"
 },
 "t/chicago-white-sox.html": {
 "hash": "cccaaba8adfc20ee",
@@ -16272,8 +16272,8 @@
 "lastmod": "2026-12-13"
 },
 "t/cincinnati-reds-rule-5.html": {
-"hash": "88022cc088392b90",
-"lastmod": "2026-11-29"
+"hash": "f2d39ca07f45a866",
+"lastmod": "2026-12-14"
 },
 "t/cincinnati-reds.html": {
 "hash": "745eb7a3db24c51e",
@@ -16296,8 +16296,8 @@
 "lastmod": "2026-12-13"
 },
 "t/cleveland-guardians-rule-5.html": {
-"hash": "8fdda1fcc7316929",
-"lastmod": "2026-11-29"
+"hash": "a5f25203e4345ce6",
+"lastmod": "2026-12-14"
 },
 "t/cleveland-guardians.html": {
 "hash": "928d52ab661ed38f",
@@ -16320,8 +16320,8 @@
 "lastmod": "2026-12-13"
 },
 "t/colorado-rockies-rule-5.html": {
-"hash": "c927cb4c825c0ab0",
-"lastmod": "2026-11-29"
+"hash": "2437dd9ce8b9181a",
+"lastmod": "2026-12-14"
 },
 "t/colorado-rockies.html": {
 "hash": "f965a31f6015d648",
@@ -16344,8 +16344,8 @@
 "lastmod": "2026-12-13"
 },
 "t/detroit-tigers-rule-5.html": {
-"hash": "baa56f4367285027",
-"lastmod": "2026-11-29"
+"hash": "9374ee5594bcae82",
+"lastmod": "2026-12-14"
 },
 "t/detroit-tigers.html": {
 "hash": "52dbad27c3b91edc",
@@ -16368,8 +16368,8 @@
 "lastmod": "2026-12-13"
 },
 "t/houston-astros-rule-5.html": {
-"hash": "201e66bdb3ea7fd5",
-"lastmod": "2026-11-29"
+"hash": "f392cd4f42de8c41",
+"lastmod": "2026-12-14"
 },
 "t/houston-astros.html": {
 "hash": "f2b8fed5a2e27fc2",
@@ -16396,8 +16396,8 @@
 "lastmod": "2026-12-13"
 },
 "t/kansas-city-royals-rule-5.html": {
-"hash": "7cb999add8889475",
-"lastmod": "2026-11-29"
+"hash": "13412c681cae751b",
+"lastmod": "2026-12-14"
 },
 "t/kansas-city-royals.html": {
 "hash": "9a9bbcc87a1efad5",
@@ -16420,8 +16420,8 @@
 "lastmod": "2026-12-13"
 },
 "t/los-angeles-angels-rule-5.html": {
-"hash": "e3f115b358bc722c",
-"lastmod": "2026-11-29"
+"hash": "21a9e396bcdec41c",
+"lastmod": "2026-12-14"
 },
 "t/los-angeles-angels.html": {
 "hash": "e7d5b7d0e30c451e",
@@ -16444,8 +16444,8 @@
 "lastmod": "2026-12-13"
 },
 "t/los-angeles-dodgers-rule-5.html": {
-"hash": "1d7ec703f824cc16",
-"lastmod": "2026-11-29"
+"hash": "c74f8fd4124ebf13",
+"lastmod": "2026-12-14"
 },
 "t/los-angeles-dodgers.html": {
 "hash": "6fbb072930b70c4a",
@@ -16468,8 +16468,8 @@
 "lastmod": "2026-12-13"
 },
 "t/miami-marlins-rule-5.html": {
-"hash": "650fba5ce0d9cef7",
-"lastmod": "2026-11-29"
+"hash": "294e5276d5700bd9",
+"lastmod": "2026-12-14"
 },
 "t/miami-marlins.html": {
 "hash": "d71ef130a7e598c1",
@@ -16492,8 +16492,8 @@
 "lastmod": "2026-12-13"
 },
 "t/milwaukee-brewers-rule-5.html": {
-"hash": "3f516c3ba1dfb2d6",
-"lastmod": "2026-11-29"
+"hash": "4b70dc149f76f760",
+"lastmod": "2026-12-14"
 },
 "t/milwaukee-brewers.html": {
 "hash": "588b45c0704e0257",
@@ -16516,8 +16516,8 @@
 "lastmod": "2026-12-13"
 },
 "t/minnesota-twins-rule-5.html": {
-"hash": "cb336daacba89353",
-"lastmod": "2026-11-29"
+"hash": "dc1fe85eee3f68ad",
+"lastmod": "2026-12-14"
 },
 "t/minnesota-twins.html": {
 "hash": "d01f1d5b4ff16eee",
@@ -16540,8 +16540,8 @@
 "lastmod": "2026-12-13"
 },
 "t/new-york-mets-rule-5.html": {
-"hash": "a789ace6af596897",
-"lastmod": "2026-11-29"
+"hash": "6a92665b11d4186d",
+"lastmod": "2026-12-14"
 },
 "t/new-york-mets.html": {
 "hash": "3ff2e829857ff288",
@@ -16564,8 +16564,8 @@
 "lastmod": "2026-12-13"
 },
 "t/new-york-yankees-rule-5.html": {
-"hash": "6a4afa8b33b371d4",
-"lastmod": "2026-11-29"
+"hash": "ab773c542f41cfdf",
+"lastmod": "2026-12-14"
 },
 "t/new-york-yankees.html": {
 "hash": "8f6bb8f78e416f17",
@@ -16588,8 +16588,8 @@
 "lastmod": "2026-12-13"
 },
 "t/philadelphia-phillies-rule-5.html": {
-"hash": "e623677eabf54d4f",
-"lastmod": "2026-11-29"
+"hash": "8f77db6dc941149b",
+"lastmod": "2026-12-14"
 },
 "t/philadelphia-phillies.html": {
 "hash": "c7e2fa0e1be85a4a",
@@ -16612,8 +16612,8 @@
 "lastmod": "2026-12-13"
 },
 "t/pittsburgh-pirates-rule-5.html": {
-"hash": "421929802de95386",
-"lastmod": "2026-11-29"
+"hash": "618159c07890fe42",
+"lastmod": "2026-12-14"
 },
 "t/pittsburgh-pirates.html": {
 "hash": "60666d30b347ce94",
@@ -16636,8 +16636,8 @@
 "lastmod": "2026-12-13"
 },
 "t/san-diego-padres-rule-5.html": {
-"hash": "05f2c32d1f23faf3",
-"lastmod": "2026-11-29"
+"hash": "738516f817475d02",
+"lastmod": "2026-12-14"
 },
 "t/san-diego-padres.html": {
 "hash": "dff2b9b14acac9b4",
@@ -16660,8 +16660,8 @@
 "lastmod": "2026-12-13"
 },
 "t/san-francisco-giants-rule-5.html": {
-"hash": "23ff2a9160c7b73f",
-"lastmod": "2026-11-29"
+"hash": "2fe26f63f3170ec7",
+"lastmod": "2026-12-14"
 },
 "t/san-francisco-giants.html": {
 "hash": "9b05302f64d8c96c",
@@ -16684,8 +16684,8 @@
 "lastmod": "2026-12-13"
 },
 "t/seattle-mariners-rule-5.html": {
-"hash": "d185c18b922efc8f",
-"lastmod": "2026-11-29"
+"hash": "21ec8f392c4cb1f1",
+"lastmod": "2026-12-14"
 },
 "t/seattle-mariners.html": {
 "hash": "d80c468074195ead",
@@ -16708,8 +16708,8 @@
 "lastmod": "2026-12-13"
 },
 "t/st-louis-cardinals-rule-5.html": {
-"hash": "9884f992987e8f45",
-"lastmod": "2026-11-29"
+"hash": "c17b634b3d3517d1",
+"lastmod": "2026-12-14"
 },
 "t/st-louis-cardinals.html": {
 "hash": "135b844ca8093686",
@@ -16732,8 +16732,8 @@
 "lastmod": "2026-12-13"
 },
 "t/tampa-bay-rays-rule-5.html": {
-"hash": "85fe133d1feed05b",
-"lastmod": "2026-11-29"
+"hash": "86c3066b9d688ace",
+"lastmod": "2026-12-14"
 },
 "t/tampa-bay-rays.html": {
 "hash": "f118086574dc0032",
@@ -16756,8 +16756,8 @@
 "lastmod": "2026-12-13"
 },
 "t/texas-rangers-rule-5.html": {
-"hash": "d8153c7575d82ab7",
-"lastmod": "2026-11-29"
+"hash": "5e331c34727f5032",
+"lastmod": "2026-12-14"
 },
 "t/texas-rangers.html": {
 "hash": "ca1eeb572711ba19",
@@ -16780,8 +16780,8 @@
 "lastmod": "2026-12-13"
 },
 "t/toronto-blue-jays-rule-5.html": {
-"hash": "755010d5b201afde",
-"lastmod": "2026-11-29"
+"hash": "7d34f0d82d62d338",
+"lastmod": "2026-12-14"
 },
 "t/toronto-blue-jays.html": {
 "hash": "37fafb44c7fff6de",
@@ -16804,8 +16804,8 @@
 "lastmod": "2026-12-13"
 },
 "t/washington-nationals-rule-5.html": {
-"hash": "339eb899c55c96a5",
-"lastmod": "2026-11-29"
+"hash": "d3e8c17d393e20ff",
+"lastmod": "2026-12-14"
 },
 "t/washington-nationals.html": {
 "hash": "cd8828fe45c5bd6d",
